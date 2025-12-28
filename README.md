@@ -1,6 +1,6 @@
-# AquaSmart (PlatformIO project)
+# AquaSmart (aquasmart_new)
 
-[![CI](https://github.com/nikolyas83/aquasmartm/actions/workflows/ci.yml/badge.svg)](https://github.com/nikolyas83/aquasmartm/actions/workflows/ci.yml)
+[![CI](https://github.com/nikolyas83/aquasmart_new/actions/workflows/ci.yml/badge.svg)](https://github.com/nikolyas83/aquasmart_new/actions/workflows/ci.yml)
 
 Quick notes to build and run this project:
 
