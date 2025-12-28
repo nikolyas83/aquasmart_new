@@ -1,4 +1,6 @@
-# Звіт змін — AquaSmart
+# Звіт змін — AquaSmart (aquasmart_new)
+
+Примітка: цей репозиторій `aquasmart_new` створено як імпорт з https://github.com/nikolyas83/aquasmartm
 
 Дата: 2025-12-28
 Автор: GitHub Copilot
